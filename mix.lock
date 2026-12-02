@@ -1,0 +1,4 @@
+%{
+  "bodge_usb": {:hex, :bodge_usb, "0.1.1", "761cffcf6c5c2813a4033899b6b491cb808214c3ea60b5473206e9f684f517b3", [:make, :mix], [{:elixir_make, "~> 0.8", [hex: :elixir_make, repo: "hexpm", optional: false]}], "hexpm", "ae72c9eb747e2bc08198adc601191d8607c4a561ee5ed497d3e87ac14312e548"},
+  "elixir_make": {:hex, :elixir_make, "0.10.1", "f5a44ab6b48421de1c4fd33c147e22cd2f82fd86e8a9a4d24809d466cad63c5e", [:mix], [], "hexpm", "ce1eaa234bc87f0279718e793fd6f8ad35b4e8ee8d412329e3879eee8d40adba"},
+}
